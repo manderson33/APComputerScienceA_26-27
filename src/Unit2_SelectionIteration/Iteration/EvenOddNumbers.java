@@ -1,4 +1,4 @@
-package Unit2_SelectionIteration.StringMethods.Iteration;
+package Unit2_SelectionIteration.Iteration;
 
 /**
  * @author marilounanderson on 07/12/2026
